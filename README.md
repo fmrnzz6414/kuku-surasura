@@ -8,7 +8,7 @@
 
 ## ▶ 使ってみる
 
-**https://YOUR-NAME.github.io/kuku-surasura/**
+**https://fmrnzz6414.github.io/kuku-surasura/**
 
 <!-- 公開後、YOUR-NAME をGitHubのユーザー名に書き換えてください -->
 
@@ -81,7 +81,7 @@ Android の Chrome、iPhone / iPad の Safari、パソコンの Chrome / Edge / 
 
 ## 関連リンク
 
-- 作品一覧（Notion）：準備中
+- 作品一覧（Notion）：https://unmarred-tailor-a76.notion.site/41e82b7a5046815d92c5caa2932b3dae
 - 高機能版（11〜19の段・わり算・□のある九九）：準備中
 
 ## 利用条件
@@ -93,4 +93,4 @@ Android の Chrome、iPhone / iPad の Safari、パソコンの Chrome / Edge / 
 
 ---
 
-作者：YOUR-NAME ／ ご意見・不具合報告は [Issues](../../issues) からどうぞ
+作者：fmrnzz6414 ／ ご意見・不具合報告は [Issues](../../issues) からどうぞ
